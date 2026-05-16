@@ -1,0 +1,5 @@
+Robotic_Arm
+numpy
+opencv-python
+pygame
+pyrealsense2-macosx; platform_system == "Darwin"
