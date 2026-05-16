@@ -9,6 +9,7 @@ Utility scripts for controlling a RealMan HumanBot / RS2 setup from a Mac and fr
 - A manual top-down grasp flow that works from macOS without `RM_API2`.
 - A pen-pick workflow based on RGB click selection.
 - A tabletop affine-calibration workflow for turning image pixels into robot XY points.
+- A `lingbot_realman_adapter/` folder for wiring this repo into `robbyant/lingbot-vla`.
 
 ## Platform notes
 
@@ -146,6 +147,22 @@ Then on the Orin:
 source /opt/ros/humble/setup.bash
 source /home/realman/workspace/rm_robot_ws/install/setup.bash
 python3 ~/orin_depth_probe.py 623 342 --topic /chest_depth_cam/depth/image_raw
+```
+
+## LingBot adapter
+
+There is a separate integration folder:
+
+```bash
+lingbot_realman_adapter/
+```
+
+Use it when you want to drive the RealMan arm from a LingBot websocket policy server.
+
+Start here:
+
+```bash
+sed -n '1,220p' lingbot_realman_adapter/README.md
 ```
 
 ## Important constraints

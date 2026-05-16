@@ -1,0 +1,47 @@
+states:
+  - observation.state.arm.position:
+      origin_keys:
+        - state:
+            start: 0
+            end: 7
+        - state:
+            start: 8
+            end: 15
+
+  - observation.state.effector.position:
+      origin_keys:
+        - state:
+            start: 7
+            end: 8
+        - state:
+            start: 15
+            end: 16
+
+actions:
+  - action.arm.position:
+      origin_keys:
+        - action:
+            start: 0
+            end: 7
+        - action:
+            start: 8
+            end: 15
+      subtract_state: false
+
+  - action.effector.position:
+      origin_keys:
+        - action:
+            start: 7
+            end: 8
+        - action:
+            start: 15
+            end: 16
+      subtract_state: false
+
+images:
+  - observation.images.camera_top:
+      origin_keys: image.base_0_rgb
+  - observation.images.camera_wrist_left:
+      origin_keys: image.left_wrist_0_rgb
+  - observation.images.camera_wrist_right:
+      origin_keys: image.right_wrist_0_rgb
