@@ -1,0 +1,25 @@
+policy:
+  host: 127.0.0.1
+  port: 8006
+  robo_name: realman_rs2_compat
+  prompt: pick up the bottle
+
+robot:
+  arm_ip: 192.168.127.19
+  arm_port: 8080
+  command_speed: 20
+  gripper_open_position: 1000
+  gripper_closed_position: 0
+  initial_gripper_position: 1000
+
+cameras:
+  top_url: http://192.168.127.113:9090/snapshot?topic=/chest_depth_cam/color/image_raw
+  left_wrist_url: http://192.168.127.113:9090/snapshot?topic=/left_arm_wide_cam/color/image_raw/compressed
+  right_wrist_url: http://192.168.127.113:9090/snapshot?topic=/right_arm_wide_cam/color/image_raw/compressed
+  duplicate_top_if_missing: true
+
+runtime:
+  loop_hz: 1.0
+  action_mode: movej
+  execute_gripper: true
+  print_observation_summary: true

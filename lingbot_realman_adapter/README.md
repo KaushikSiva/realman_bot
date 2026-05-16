@@ -133,6 +133,16 @@ python lingbot_realman_adapter/run_realman_lingbot.py \
   --execute
 ```
 
+## macOS CPU-only integration test
+
+If you only want to test the adapter plumbing on a Mac without running the real LingBot model, use:
+
+```bash
+sed -n '1,220p' lingbot_realman_adapter/mac_cpu_test/README.md
+```
+
+That path uses a mock LingBot-compatible websocket server and is meant for protocol validation only.
+
 ## Safety
 
 - The adapter clamps to the first 7 joints plus one gripper scalar from the returned action.
